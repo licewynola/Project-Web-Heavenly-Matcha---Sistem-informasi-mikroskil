@@ -10,15 +10,16 @@
     <nav class="navbar">
         <div class="container nav-content">
             <h1 class="logo">Heavenly<span>Matcha</span></h1>
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
             <ul class="nav-links">
                 <li><a href="beranda.html" class="active">Beranda</a></li>
                 <li><a href="menu.html">Menu</a></li>
-                <li><a href="favorit.html">Favorit</a></li>
             </ul>
-            <div class="nav-actions">
-                <button class="icon-btn">🔍</button>
-                <button class="icon-btn cart-btn">🛒 <span class="badge">3</span></button>
-            </div>
         </div>
     </nav>
 
@@ -29,7 +30,6 @@
                 <h2>Ketenangan dalam Setiap Tegukan</h2>
                 <p>Temukan koleksi matcha otentik mulai dari minuman latte yang lembut hingga pastry renyah, dibuat langsung oleh ahli kami di Binjai.</p>
                 <div class="hero-buttons">
-                    <button class="btn btn-primary">Pesan Sekarang</button>
                     <button class="btn btn-secondary"><a href="menu.html">Lihat Menu</a></button>
                 </div>
             </div>
@@ -41,35 +41,29 @@
     </header>
 
     <main class="container">
-        
-        <section class="categories-section">
-            <div class="section-title">
-                <h3>Kategori Populer</h3>
-            </div>
-            <div class="category-grid">
-                <div class="category-card active">
-                    <span class="icon">🍵</span>
-                    <span>Minuman Panas</span>
+        <!-- PROMO -->
+        <section class="promo-section">
+            <div class="promo-banner-grid">
+                <div class="promo-banner">
+                    <h2>🎉 Promo Minggu Ini</h2>
+                    <p>Beli 2 Matcha Latte Gratis 1 Matcha Cookies</p>
+                    <button class="btn btn-primary">
+                        Klaim Promo
+                    </button>
                 </div>
-                <div class="category-card">
-                    <span class="icon">🧋</span>
-                    <span>Minuman Dingin</span>
-                </div>
-                <div class="category-card">
-                    <span class="icon">🍰</span>
-                    <span>Pastry & Kue</span>
-                </div>
-                <div class="category-card">
-                    <span class="icon">🍦</span>
-                    <span>Gelato & Dessert</span>
+                <div class="promo-banner">
+                    <h2>🎉 promo selasa sehat </h2>
+                    <p>Beli 2 Matcha Latte Gratis 1 Matcha roll cake</p>
+                    <button class="btn btn-primary">
+                        Klaim Promo
+                    </button>
                 </div>
             </div>
         </section>
 
         <section class="products-section">
             <div class="section-header">
-                <h3>Menu Unggulan</h3>
-                <button class="filter-toggle">Filter ∨</button>
+                <h3>favorite ⭐</h3>
             </div>
             
             <div class="product-grid">
@@ -81,113 +75,38 @@
                     <div class="product-detail">
                         <h4>Matcha Latte Art</h4>
                         <p>Bubuk matcha grade seremonial dengan susu oat creamy.</p>
-                        <div class="product-footer">
-                            <span class="price">Rp 35.000</span>
-                        </div>
                     </div>
                 </article>
 
                 <article class="product-item">
                     <div class="product-img-wrapper">
-                        <img src="/matcha_croissant.jpg" alt="Matcha Croissant">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKCywISeCrZOTgSc3QCtdiq_wWNOtCRof9VXzPj8eZWQ&s=10" alt="Matcha Croissant">
                     </div>
                     <div class="product-detail">
                         <h4>Matcha Croissant</h4>
                         <p>Layer mentega prancis dengan isian krim matcha cair.</p>
-                        <div class="product-footer">
-                            <span class="price">Rp 28.000</span>
-                        </div>
                     </div>
                 </article>
 
                 <article class="product-item">
                     <div class="product-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=80" alt="Iced Matcha">
+                        <img src="https://www.ohhowcivilized.com/wp-content/uploads/2019/07/0719-matcha-frappuccino-8.jpg">
                     </div>
                     <div class="product-detail">
                         <h4>Iced Matcha Blend</h4>
                         <p>Frappe matcha dengan topping whip cream vanilla.</p>
-                        <div class="product-footer">
-                            <span class="price">Rp 38.000</span>
-                        </div>
                     </div>
                 </article>
 
                 <article class="product-item">
                     <div class="product-img-wrapper">
-                        <img src="/matcha-roll-cake-DSC_9708-1600.jpg" alt="Matcha Roll Cake">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Matcha%20rollcake%20-%20Ikigai%20Coffee%202023-07-30.jpg" alt="Matcha Roll Cake">
                     </div>
                     <div class="product-detail">
                         <h4>Matcha Roll Cake</h4>
                         <p>Bolu lembut dengan selai matcha pekat di tengah.</p>
-                        <div class="product-footer">
-                            <span class="price">Rp 25.000</span>
-                        </div>
                     </div>
-                </article>
-                <!-- STATISTIK -->
-                <section class="stats-section">
-                    <div class="section-title">
-                        <h3>Mengapa Heavenly Matcha?</h3>
-                    </div>
-
-                    <div class="category-grid">
-                        <div class="category-card">
-                            <h2>4.9⭐</h2>
-                            <p>Rating Pelanggan</p>
-                        </div>
-
-                        <div class="category-card">
-                            <h2>5K+</h2>
-                            <p>Pelanggan Puas</p>
-                        </div>
-
-                        <div class="category-card">
-                            <h2>20+</h2>
-                            <p>Varian Matcha</p>
-                        </div>
-
-                        <div class="category-card">
-                            <h2>100%</h2>
-                            <p>Premium Matcha</p>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- PROMO -->
-                <section class="promo-section">
-                    <div class="promo-banner">
-                        <h2>🎉 Promo Minggu Ini</h2>
-                        <p>Beli 2 Matcha Latte Gratis 1 Matcha Cookies</p>
-                        <button class="btn btn-primary">
-                            Klaim Promo
-                        </button>
-                    </div>
-                </section>
-
-                <!-- TESTIMONI -->
-                <section class="testimonial-section">
-                    <div class="section-title">
-                        <h3>💬 Testimoni Pelanggan</h3>
-                    </div>
-
-                    <div class="category-grid">
-                        <div class="category-card">
-                            <p>"Matchanya autentik dan creamy!"</p>
-                            <strong>- Sarah</strong>
-                        </div>
-
-                        <div class="category-card">
-                            <p>"Croissant matchanya bikin ketagihan."</p>
-                            <strong>- Kevin</strong>
-                        </div>
-
-                        <div class="category-card">
-                            <p>"Tempat favorit pecinta matcha."</p>
-                            <strong>- Michelle</strong>
-                        </div>
-                    </div>
-                </section>
+                </article>        
             </div>
         </section>
     </main>
@@ -204,6 +123,9 @@
             <p>✉️ hello@heavenlymatcha.com</p>
         </div>
     </footer>
-
+    <script src="/CSS/script.js"></script>
+    <script>
+        <button class="icon-btn cart-btn" onclick="window.location.href='struk.html'">🛒 <span class="badge" id="cartCount">0</span></button>
+    </script>
 </body>
 </html>

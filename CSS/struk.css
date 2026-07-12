@@ -1,0 +1,211 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Courier New', monospace;
+}
+
+body{
+    background:#f3f4f6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.receipt{
+    width:350px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.header{
+    text-align:center;
+}
+
+.header h2{
+    color:#2c5d48;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+    font-size:14px;
+}
+
+.info{
+    margin:15px 0;
+}
+
+.info p{
+    font-size:14px;
+    margin:5px 0;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+    font-size:15px;
+}
+
+.summary div{
+    display:flex;
+    justify-content:space-between;
+    margin:10px 0;
+}
+
+.total{
+    font-size:20px;
+    font-weight:bold;
+    color:#2c5d48;
+}
+
+.footer{
+    text-align:center;
+    margin-top:15px;
+}
+
+.footer p{
+    color:#777;
+    font-size:13px;
+}
+
+hr{
+    border:none;
+    border-top:1px dashed #ccc;
+    margin:15px 0;
+}
+
+.print-btn{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2c5d48;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.print-btn:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+}
+.action-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:20px;
+}
+
+.print-btn,
+.back-btn,
+.order-btn,
+.finish-btn{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.print-btn{
+    background:#2c5d48;
+    color:white;
+}
+
+.back-btn{
+    background:#2c5d48;
+    color:white;
+}
+
+.order-btn,
+.finish-btn{
+    background:#2c5d48;
+    color:white;
+}
+
+.print-btn:hover,
+.back-btn:hover,
+.order-btn:hover,
+.finish-btn:hover{
+    transform:translateY(-2px);
+    opacity:0.9;
+}
+.hapus-btn{
+    display: block;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: red;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+.receipt-table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+}
+
+.receipt-table th,
+.receipt-table td{
+    padding:10px;
+    border-bottom:1px dashed #ccc;
+}
+
+.receipt-table th{
+    background:#f3f3f3;
+    color:#1e4635;
+}
+
+.receipt-table td:last-child,
+.receipt-table th:last-child{
+    text-align:right;
+}
+
+.receipt-table td:first-child{
+    text-align:center;
+    width:50px;
+}
+
+.receipt-table tfoot td{
+    font-size:18px;
+    color:#1e4635;
+}
+.receipt-table small{
+    display:block;
+    color:#666;
+    line-height:1.5;
+    margin-top:4px;
+}
+
+.receipt-table strong{
+    font-size:14px;
+}
+@media print{ /*Supaya saat dicetak tombolnya tidak ikut tercetak*/
+    .print-btn{
+        display:none;
+    }
+
+    body{
+        background:white;
+    }
+
+    .receipt{
+        box-shadow:none;
+        border:none;
+        width:100%;
+    }
+}
